@@ -13,18 +13,28 @@
     },
     "pushup": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Muscle_Strengthening_at_Home_-_Push-ups.webm",
-      "credit": "CDC · public domain · full 71-second instruction",
+      "credit": "CDC \u00b7 public domain \u00b7 full 71-second instruction",
       "link": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm"
     },
     "curl": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Muscle_Strengthening_at_Home_-_Bicep_Curls.webm",
-      "credit": "CDC · public domain · full 65-second instruction",
+      "credit": "CDC \u00b7 public domain \u00b7 full 65-second instruction",
       "link": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Bicep_Curls.webm"
     },
     "curl2": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Muscle_Strengthening_at_Home_-_Bicep_Curls.webm",
-      "credit": "CDC · public domain · full 65-second instruction",
+      "credit": "CDC \u00b7 public domain \u00b7 full 65-second instruction",
       "link": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Bicep_Curls.webm"
+    },
+    "bridge": {
+      "url": "https://www.pexels.com/download/video/8520042/",
+      "credit": "KoolShooters / Pexels",
+      "link": "https://www.pexels.com/video/a-man-doing-glute-bridges-8520042/"
+    },
+    "lunge": {
+      "url": "https://www.pexels.com/download/video/8456719/",
+      "credit": "Mikhail Nilov / Pexels",
+      "link": "https://www.pexels.com/video/a-woman-doing-reverse-lunges-8456719/"
     }
   }
 }
