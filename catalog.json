@@ -13,17 +13,17 @@
     },
     "pushup": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Muscle_Strengthening_at_Home_-_Push-ups.webm",
-      "credit": "CDC \u00b7 public domain \u00b7 full 71-second instruction",
+      "credit": "CDC · public domain · full 71-second instruction",
       "link": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Push-ups.webm"
     },
     "curl": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Muscle_Strengthening_at_Home_-_Bicep_Curls.webm",
-      "credit": "CDC \u00b7 public domain \u00b7 full 65-second instruction",
+      "credit": "CDC · public domain · full 65-second instruction",
       "link": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Bicep_Curls.webm"
     },
     "curl2": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Muscle_Strengthening_at_Home_-_Bicep_Curls.webm",
-      "credit": "CDC \u00b7 public domain \u00b7 full 65-second instruction",
+      "credit": "CDC · public domain · full 65-second instruction",
       "link": "https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_Home_-_Bicep_Curls.webm"
     },
     "bridge": {
@@ -35,6 +35,26 @@
       "url": "https://www.pexels.com/download/video/8456719/",
       "credit": "Mikhail Nilov / Pexels",
       "link": "https://www.pexels.com/video/a-woman-doing-reverse-lunges-8456719/"
+    },
+    "push": {
+      "url": "https://www.pexels.com/download/video/5034563/",
+      "credit": "Ketut Subiyanto / Pexels · 6-second preview; playback to test",
+      "link": "https://www.pexels.com/video/a-man-doing-wall-push-ups-5034563/"
+    },
+    "box": {
+      "url": "https://www.pexels.com/download/video/7187405/",
+      "credit": "RDNE Stock project / Pexels · 12-second preview; playback to test",
+      "link": "https://www.pexels.com/video/man-shadow-boxing-7187405/"
+    },
+    "plank": {
+      "url": "https://www.pexels.com/download/video/31035751/",
+      "credit": "Aliaksei Masiukevich / Pexels · 11-second candidate; confirm forearm position before use",
+      "link": "https://www.pexels.com/video/woman-performing-plank-exercise-in-gym-31035751/"
+    },
+    "shoulder": {
+      "url": "https://www.pexels.com/download/video/4367541/",
+      "credit": "Pavel Danilyuk / Pexels · 25-second candidate; confirm seated back-supported form before use",
+      "link": "https://www.pexels.com/video/a-man-doing-dumbbell-shoulder-press-4367541/"
     }
   }
 }
